@@ -53,7 +53,7 @@ The app follows an MVC-style architecture with FastAPI for backend APIs, all wra
 | ORM/Database Layer  | SQLAlchemy + SQLite                 |
 | LLM Parser          | Local LLM via Ollama (`llama3`, `mistral`, etc.) |
 | Containerization    | Docker                              |
-| Charts/Stats        | ApexCharts or Recharts (via Svelte wrapper) |
+| Charts/Stats        | SVG |
 
 > 🧠 **Why Tauri + SvelteKit?**  
 Tauri apps use native webview technology, making them much smaller, faster, and more secure than Electron-based apps. SvelteKit adds an elegant, reactive framework for building the UI with near-zero overhead.
